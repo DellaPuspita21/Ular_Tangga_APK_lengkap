@@ -1,0 +1,7 @@
+CARA MEMBUKA (PENTING)
+1. Klik kanan file ZIP > Extract All. Jangan dibuka langsung dari dalam ZIP.
+2. Buka folder hasil ekstrak, lalu klik dua kali "index.html" (pakai Chrome atau Edge).
+3. Tunggu beberapa detik sampai muncul sampul, lalu klik layar sekali agar musik mulai.
+
+File index.html harus selalu satu folder dengan folder "data". Jangan dipisah atau dipindah sendirian.
+Tidak bisa dibuka di HP lewat file manager. Untuk HP gunakan file APK.
